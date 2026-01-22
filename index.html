@@ -1,0 +1,31 @@
+
+
+<div id="valid">
+
+<iframe width="400" height="225" src="
+
+https://www.youtube.com/embed/lvFmzrYzRDA?si=H_oEPgPlmq6pqLqJ
+  
+&amp;rel=0&amp;modestbranding=1&amp;cc_load_policy=0
+" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ></iframe>
+
+</div>
+<div id="error"><center>Your software is out of date</center></div>
+
+<script>
+
+    const currentDate = new Date();
+
+    const targetDate = new Date(2027, 0, 6); // Note: Month is zero-based (0 = January, 3 = April)
+
+    if (currentDate > targetDate) {
+
+        document.getElementById('valid').style.display = 'none';
+
+    } else {
+
+        document.getElementById('error').style.display = 'none';
+
+    }
+
+</script>
